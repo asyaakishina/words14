@@ -133,12 +133,7 @@
 
   <script>
     const words = [
-      { eng: "airless", rus: "безвоздушный" },
-      { eng: "appliance", rus: "бытовой прибор" },
-      { eng: "armchair", rus: "кресло" },
-      { eng: "astronaut", rus: "астронавт, космонавт" },
-      { eng: "bacteria", rus: "бактерии" },
-      { eng: "do the ironing", rus: "гладить белье" },
+      { eng: "do the ironing", rus: "гладить бельё" },
       { eng: "do the laundry", rus: "стирать одежду" },
       { eng: "do the washing-up", rus: "мыть тарелки" },
       { eng: "dust the furniture", rus: "протирать мебель" },
@@ -181,7 +176,7 @@
       wordDisplay.textContent = word.rus; // Показываем русское слово
       optionsContainer.innerHTML = "";
 
-      // Создаём 4 варианта английского перевода (1 правильный + 3 случайных)
+      // Создаём варианты: правильный + 3 случайных
       const allEng = [...words.map(w => w.eng)];
       const incorrectOptions = [];
       for (let i = 0; i < 3; i++) {
